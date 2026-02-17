@@ -111,7 +111,7 @@ const BookingSection = () => {
           className="text-center mb-12"
         >
           <span className="inline-block px-4 py-2 bg-primary-100 text-primary-600 rounded-full text-sm font-semibold mb-4">
-            Book Repair
+            Book Service
           </span>
           <h2 className="font-display font-bold text-4xl sm:text-5xl text-neutral-900 mb-4">
             Schedule Your <span className="gradient-text">Repair Service</span>
@@ -169,11 +169,11 @@ const BookingSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-white/70">Call Us</p>
-                    <p className="font-semibold">+1 (234) 567-890</p>
+                    <p className="font-semibold">+91 8651537796</p>
                   </div>
                 </a>
                 <button
-                  onClick={() => window.open('https://wa.me/1234567890?text=Hi! I need help with booking.', '_blank')}
+                  onClick={() => window.open('https://wa.me/8651537796?text=Hi! I need help with booking.', '_blank')}
                   className="flex items-center space-x-3 text-white/90 hover:text-white transition-colors w-full"
                 >
                   <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
@@ -190,7 +190,7 @@ const BookingSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-white/70">Working Hours</p>
-                    <p className="font-semibold">Mon-Sat: 9AM - 7PM</p>
+                    <p className="font-semibold">Mon-Sun: 9AM - 7PM</p>
                   </div>
                 </div>
               </div>

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const WhatsAppButton = () => {
   // Replace with actual phone number in international format (without + or spaces)
-  const phoneNumber = '1234567890'; // Example: '919876543210' for India
+  const phoneNumber = '8651537796'; // Example: '919876543210' for India
   const message = encodeURIComponent(
     'Hi! I would like to inquire about your repair services.'
   );
